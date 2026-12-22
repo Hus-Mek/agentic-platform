@@ -4,45 +4,7 @@
 
 Before ANY coding task, determine which skill(s) from `.agent-skills/skills/` apply. If a skill matches, load it and follow it.
 
-### All 24 Skills by Phase
-
-**DEFINE:**
-- `interview-me` — One-question-at-a-time interview to extract what user wants
-- `idea-refine` — Divergent/convergent thinking to turn vague concepts into proposals
-- `spec-driven-development` — Write PRD before code
-
-**PLAN:**
-- `planning-and-task-breakdown` — Decompose specs into verifiable tasks with ACs
-
-**BUILD:**
-- `incremental-implementation` — Thin vertical slices, test-verify-commit
-- `test-driven-development` — Red-Green-Refactor, test pyramid
-- `context-engineering` — Feed agents right info at right time
-- `source-driven-development` — Ground decisions in official docs
-- `doubt-driven-development` — Adversarial fresh-context review of decisions
-- `frontend-ui-engineering` — Components, design systems, a11y
-- `api-and-interface-design` — Contract-first, Hyrum's Law
-
-**VERIFY:**
-- `browser-testing-with-devtools` — DOM inspection, console, network
-- `debugging-and-error-recovery` — Five-step triage
-
-**REVIEW:**
-- `code-review-and-quality` — Five-axis review, change sizing
-- `code-simplification` — Chesterton's Fence, Rule of 500
-- `security-and-hardening` — OWASP Top 10, auth, secrets
-- `performance-optimization` — Measure-first, Core Web Vitals
-
-**SHIP:**
-- `git-workflow-and-versioning` — Trunk-based, atomic commits
-- `ci-cd-and-automation` — Shift Left, feature flags
-- `deprecation-and-migration` — Code-as-liability
-- `documentation-and-adrs` — ADRs, document the why
-- `observability-and-instrumentation` — RED metrics, tracing
-- `shipping-and-launch` — Pre-launch checklists, staged rollouts
-
-**META:**
-- `using-agent-skills` — Maps incoming work to correct skill
+Start with `using-agent-skills`, which maps incoming work to the right skill. List `.agent-skills/skills/` for the rest.
 
 ## PONYTAIL — Lazy Senior Dev Mode (ALWAYS ACTIVE)
 
